@@ -1,0 +1,23 @@
+# Raw microscopy images
+*.tif
+*.tiff
+*.czi
+*.nd2
+*.lif
+
+# Generated outputs
+results/
+outputs/
+cache/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
